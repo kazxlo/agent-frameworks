@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T00:39:23.659Z",
+  "lastUpdated": "2026-12-01T16:44:56.226Z",
   "frameworks": [
     {
       "id": "claude-agent-sdk",
@@ -37,7 +37,7 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 157645,
+      "stars": 157752,
       "latestVersion": "v2.1.333",
       "latestReleaseDate": "2026-11-30T22:30:49Z",
       "npmDownloads": null
@@ -77,10 +77,10 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 28298,
+      "stars": 28316,
       "latestVersion": "@ai-sdk/vue@2.0.295",
       "latestReleaseDate": "2026-11-30T18:58:58Z",
-      "npmDownloads": 189500563
+      "npmDownloads": 193259083
     },
     {
       "id": "google-adk",
@@ -118,7 +118,7 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 22456,
+      "stars": 22467,
       "latestVersion": "v2.15.1",
       "latestReleaseDate": "2026-11-25T01:01:43Z",
       "npmDownloads": null
@@ -197,7 +197,7 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 30953,
+      "stars": 30973,
       "latestVersion": "v0.26.1",
       "latestReleaseDate": "2026-11-30T18:53:08Z",
       "npmDownloads": null
@@ -237,7 +237,7 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 17,
+      "stars": 76,
       "latestVersion": "python-1.26.0",
       "latestReleaseDate": "2026-11-13T08:28:16Z",
       "npmDownloads": null
@@ -276,7 +276,7 @@
         "persistence": false,
         "visual_tools": false
       },
-      "stars": 30601,
+      "stars": 30615,
       "latestVersion": "v1.26.0",
       "latestReleaseDate": "2026-05-29T05:09:47Z",
       "npmDownloads": null
@@ -317,7 +317,7 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 53086,
+      "stars": 53094,
       "latestVersion": "v0.14.26",
       "latestReleaseDate": "2026-11-13T22:38:15Z",
       "npmDownloads": null
@@ -358,7 +358,7 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 150204,
+      "stars": 150240,
       "latestVersion": "langchain-core==1.8.5",
       "latestReleaseDate": "2026-11-25T21:52:39Z",
       "npmDownloads": null
@@ -399,9 +399,9 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 45625,
-      "latestVersion": "cli==0.4.44",
-      "latestReleaseDate": "2026-11-25T20:52:34Z",
+      "stars": 45665,
+      "latestVersion": "1.2.25",
+      "latestReleaseDate": "2026-12-01T15:43:20Z",
       "npmDownloads": null
     },
     {
@@ -438,7 +438,7 @@
         "persistence": false,
         "visual_tools": false
       },
-      "stars": 21475,
+      "stars": 21482,
       "latestVersion": "v2.77.0",
       "latestReleaseDate": "2026-11-27T23:32:31Z",
       "npmDownloads": null
@@ -477,10 +477,10 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 124922,
+      "stars": 125063,
       "latestVersion": "v1.7.0",
       "latestReleaseDate": "2026-11-27T17:01:43Z",
-      "npmDownloads": 84
+      "npmDownloads": 81
     },
     {
       "id": "crewai",
@@ -516,7 +516,7 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 61391,
+      "stars": 61407,
       "latestVersion": "1.15.47",
       "latestReleaseDate": "2026-11-30T13:42:56Z",
       "npmDownloads": null
@@ -555,7 +555,7 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 43345,
+      "stars": 43355,
       "latestVersion": "v3.2.1",
       "latestReleaseDate": "2026-11-17T17:05:45Z",
       "npmDownloads": null
