@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T14:58:09.293Z",
+  "lastUpdated": "2026-12-09T01:07:00.235Z",
   "frameworks": [
     {
       "id": "claude-agent-sdk",
@@ -37,9 +37,9 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 158499,
-      "latestVersion": "v2.1.339",
-      "latestReleaseDate": "2026-12-07T21:23:46Z",
+      "stars": 158539,
+      "latestVersion": "v2.1.340",
+      "latestReleaseDate": "2026-12-08T22:05:51Z",
       "npmDownloads": null
     },
     {
@@ -77,9 +77,9 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 28441,
-      "latestVersion": "@ai-sdk/zai@3.0.64",
-      "latestReleaseDate": "2026-12-04T22:07:16Z",
+      "stars": 28451,
+      "latestVersion": "@ai-sdk/minimax@2.0.46",
+      "latestReleaseDate": "2026-12-09T00:47:15Z",
       "npmDownloads": 198056847
     },
     {
@@ -118,7 +118,7 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 22597,
+      "stars": 22600,
       "latestVersion": "v2.16.0",
       "latestReleaseDate": "2026-12-03T19:30:36Z",
       "npmDownloads": null
@@ -197,7 +197,7 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 31095,
+      "stars": 31111,
       "latestVersion": "v0.26.2",
       "latestReleaseDate": "2026-12-01T18:40:44Z",
       "npmDownloads": null
@@ -237,9 +237,9 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 227,
-      "latestVersion": "dotnet-1.29.0",
-      "latestReleaseDate": "2026-12-08T13:31:11Z",
+      "stars": 236,
+      "latestVersion": "python-1.27.0",
+      "latestReleaseDate": "2026-12-08T15:16:29Z",
       "npmDownloads": null
     },
     {
@@ -276,7 +276,7 @@
         "persistence": false,
         "visual_tools": false
       },
-      "stars": 30723,
+      "stars": 30726,
       "latestVersion": "v1.26.0",
       "latestReleaseDate": "2026-05-29T05:09:47Z",
       "npmDownloads": null
@@ -317,7 +317,7 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 53190,
+      "stars": 53198,
       "latestVersion": "v0.14.26",
       "latestReleaseDate": "2026-11-13T22:38:15Z",
       "npmDownloads": null
@@ -358,7 +358,7 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 150523,
+      "stars": 150554,
       "latestVersion": "langchain-core==1.9.2",
       "latestReleaseDate": "2026-12-07T02:05:32Z",
       "npmDownloads": null
@@ -399,9 +399,9 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 45997,
-      "latestVersion": "cli==0.5.0",
-      "latestReleaseDate": "2026-12-07T14:57:46Z",
+      "stars": 46013,
+      "latestVersion": "1.3.0",
+      "latestReleaseDate": "2026-12-08T22:33:18Z",
       "npmDownloads": null
     },
     {
@@ -438,9 +438,9 @@
         "persistence": false,
         "visual_tools": false
       },
-      "stars": 21602,
-      "latestVersion": "v2.79.0",
-      "latestReleaseDate": "2026-12-04T21:37:44Z",
+      "stars": 21604,
+      "latestVersion": "v2.80.0",
+      "latestReleaseDate": "2026-12-09T00:06:06Z",
       "npmDownloads": null
     },
     {
@@ -477,7 +477,7 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 126198,
+      "stars": 126261,
       "latestVersion": "v1.8.0",
       "latestReleaseDate": "2026-12-03T12:41:14Z",
       "npmDownloads": 94
@@ -516,9 +516,9 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 61630,
-      "latestVersion": "1.15.50",
-      "latestReleaseDate": "2026-12-04T22:04:00Z",
+      "stars": 61639,
+      "latestVersion": "1.15.51",
+      "latestReleaseDate": "2026-12-08T22:39:36Z",
       "npmDownloads": null
     },
     {
@@ -555,9 +555,9 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 43429,
-      "latestVersion": "v3.3.1",
-      "latestReleaseDate": "2026-12-07T14:10:35Z",
+      "stars": 43432,
+      "latestVersion": "v3.3.2",
+      "latestReleaseDate": "2026-12-08T21:27:21Z",
       "npmDownloads": null
     }
   ]
