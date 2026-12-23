@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T10:59:41.568Z",
+  "lastUpdated": "2026-12-23T17:43:49.319Z",
   "frameworks": [
     {
       "id": "claude-agent-sdk",
@@ -37,7 +37,7 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 160187,
+      "stars": 160230,
       "latestVersion": "v2.1.357",
       "latestReleaseDate": "2026-12-23T03:05:04Z",
       "npmDownloads": null
@@ -77,10 +77,10 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 28703,
+      "stars": 28711,
       "latestVersion": "@ai-sdk/workflow-harness@1.0.224",
       "latestReleaseDate": "2026-12-22T15:44:47Z",
-      "npmDownloads": 206089377
+      "npmDownloads": 211467949
     },
     {
       "id": "google-adk",
@@ -118,7 +118,7 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 22798,
+      "stars": 22803,
       "latestVersion": "v2.17.1",
       "latestReleaseDate": "2026-12-17T23:22:02Z",
       "npmDownloads": null
@@ -197,7 +197,7 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 31504,
+      "stars": 31514,
       "latestVersion": "v0.29.0",
       "latestReleaseDate": "2026-12-21T21:11:58Z",
       "npmDownloads": null
@@ -237,7 +237,7 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 462,
+      "stars": 466,
       "latestVersion": "python-1.29.0",
       "latestReleaseDate": "2026-12-18T15:29:55Z",
       "npmDownloads": null
@@ -276,7 +276,7 @@
         "persistence": false,
         "visual_tools": false
       },
-      "stars": 30951,
+      "stars": 30961,
       "latestVersion": "v1.26.1",
       "latestReleaseDate": "2026-12-16T19:34:24Z",
       "npmDownloads": null
@@ -317,7 +317,7 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 53374,
+      "stars": 53377,
       "latestVersion": "v0.14.26",
       "latestReleaseDate": "2026-11-13T22:38:15Z",
       "npmDownloads": null
@@ -358,7 +358,7 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 151126,
+      "stars": 151139,
       "latestVersion": "langchain-core==1.9.6",
       "latestReleaseDate": "2026-12-21T06:45:44Z",
       "npmDownloads": null
@@ -399,7 +399,7 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 46688,
+      "stars": 46708,
       "latestVersion": "1.3.6",
       "latestReleaseDate": "2026-12-22T18:54:43Z",
       "npmDownloads": null
@@ -438,7 +438,7 @@
         "persistence": false,
         "visual_tools": false
       },
-      "stars": 21887,
+      "stars": 21899,
       "latestVersion": "v2.84.0",
       "latestReleaseDate": "2026-12-22T23:46:34Z",
       "npmDownloads": null
@@ -477,10 +477,10 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 128766,
+      "stars": 128882,
       "latestVersion": "v1.11.0",
       "latestReleaseDate": "2026-12-21T22:24:09Z",
-      "npmDownloads": 127
+      "npmDownloads": 134
     },
     {
       "id": "crewai",
@@ -516,7 +516,7 @@
         "persistence": "partial",
         "visual_tools": true
       },
-      "stars": 62162,
+      "stars": 62173,
       "latestVersion": "1.15.54",
       "latestReleaseDate": "2026-12-19T01:12:48Z",
       "npmDownloads": null
@@ -555,7 +555,7 @@
         "persistence": true,
         "visual_tools": true
       },
-      "stars": 43591,
+      "stars": 43600,
       "latestVersion": "v3.3.5",
       "latestReleaseDate": "2026-12-18T22:00:41Z",
       "npmDownloads": null
